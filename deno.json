@@ -1,0 +1,8 @@
+{
+  "fmt": {
+    "lineWidth": 80,
+    "proseWrap": "always",
+    "include": ["**/*.md"],
+    "exclude": [".git", "node_modules", ".mdbase"]
+  }
+}

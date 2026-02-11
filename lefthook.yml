@@ -1,0 +1,10 @@
+pre-commit:
+  parallel: true
+  commands:
+    fmt:
+      glob: "*.md"
+      run: mise exec -- deno fmt --check
+    lint:
+      run: mise run lint
+    test:
+      run: mise run test

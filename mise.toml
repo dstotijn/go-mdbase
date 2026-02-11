@@ -1,0 +1,20 @@
+[tools]
+deno = "2.6.9"
+go = "1.26.0"
+golangci-lint = "2.9.0"
+lefthook = "2.1.0"
+
+[hooks]
+postinstall = "lefthook install"
+
+[tasks.fmt]
+run = "deno fmt"
+description = "Format markdown files"
+
+[tasks.lint]
+run = "golangci-lint run ./..."
+description = "Run linters"
+
+[tasks.test]
+run = "go test ./..."
+description = "Run tests"
